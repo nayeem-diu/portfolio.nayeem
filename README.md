@@ -6,7 +6,7 @@ A modern, interactive personal portfolio website showcasing my projects, technic
 
 ## Live Preview
 
-- **Website:** [Add your live website URL here](https://ahmednayeem.vercel.app)
+- **Website:** [MyPortfolio](https://diunayeem.vercel.app/)
 - **Developer:** Ishtiaque Ahmed
 - **Location:** Dhaka, Bangladesh
 - **Email:** info.ishtiaque@gmail.com
@@ -118,6 +118,7 @@ Computer Science & Engineering Student — Daffodil International University
 - Telegram: [@ahmed_nayeem](https://t.me/ahmed_nayeem)
 - GitHub: [nayeem-diu](https://github.com/nayeem-diu)
 - profile-card: [ahmednayeem.vercel.app](https://ahmednayeem.vercel.app)
+- Visit On: [MyPortfolio](https://diunayeem.vercel.app/)
 
 ---
 
