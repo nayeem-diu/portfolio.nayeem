@@ -1,0 +1,68 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;display=swap">
+<style id="typography">
+:root {
+  --font-head: 'Sora', 'Hind Siliguri', system-ui, sans-serif;
+  --font-body: 'Inter', 'Hind Siliguri', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-h1: clamp(2.125rem, 1.45rem + 3vw, 3.625rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.55vw, 2.5rem);
+  --fs-card-title: clamp(1.375rem, 1.22rem + .7vw, 1.75rem);
+  --fs-h3: clamp(1.125rem, 1.07rem + .25vw, 1.3125rem);
+  --fs-lead: clamp(1rem, .96rem + .2vw, 1.125rem);
+  --fs-body: 1rem;
+  --fs-small: .875rem;
+  --fs-caption: .8125rem;
+  --fs-button: .9375rem;
+}
+
+/* Families */
+*, *::before, *::after { font-family: var(--font-body) !important; }
+h1, h1 *, h2, h2 *, h3, h3 *, .stat-num, .goodbye-text { font-family: var(--font-head) !important; }
+body { line-height: 1.65; font-kerning: normal; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* H1 (hero) */
+#home h1 { font-size: var(--fs-h1) !important; font-weight: 800; line-height: 1.12 !important; letter-spacing: -.03em !important; }
+
+/* H2 (section titles) */
+#projects h2, #services h2, #skills h2, #soft-skills .section-title, #testimonials .section-title {
+  font-size: var(--fs-h2) !important; font-weight: 700 !important; line-height: 1.2 !important; letter-spacing: -.025em !important; }
+
+/* Card & popup titles */
+#contact h1, #contact h2, #feedback h1, #modalContent h2, #modalTitle, .adm-box > h2, .adm-row > h2, .congrats-card h2 {
+  font-size: var(--fs-card-title) !important; font-weight: 700 !important; line-height: 1.28 !important; letter-spacing: -.02em !important; }
+
+/* H3 */
+#projectsGrid h3, #services h3, #skills h3, #soft-skills .card-title, #modalContent h3, #contactModal h3 {
+  font-size: var(--fs-h3) !important; font-weight: 600 !important; line-height: 1.35 !important; letter-spacing: -.01em !important; }
+h1, h2, h3 { text-wrap: balance; }
+
+/* Body */
+p { text-wrap: pretty; }
+body .text-lg, body .sm\:text-lg { font-size: var(--fs-lead); line-height: 1.7; }
+body .text-base, body .sm\:text-base { font-size: var(--fs-body); line-height: 1.65; }
+body .text-sm { font-size: var(--fs-small); line-height: 1.6; }
+@media (min-width: 640px) { body .sm\:text-base { font-size: var(--fs-body); } body .sm\:text-lg { font-size: var(--fs-lead); } }
+.leading-relaxed { line-height: 1.7 !important; }
+#soft-skills .section-subtitle { font-size: var(--fs-lead); line-height: 1.7; }
+#soft-skills .card-desc { font-size: .9375rem; line-height: 1.65; }
+#soft-skills .highlights-list li { font-size: .9375rem; line-height: 1.5; }
+#testimonials .quote { font-size: var(--fs-small); line-height: 1.65; }
+
+/* Captions & labels */
+body .text-xs, body .text-\[11px\] { font-size: var(--fs-caption); line-height: 1.5; letter-spacing: .005em; }
+#testimonials .author-role, #testimonials .card-tags span, #soft-skills .flip-hint, .adm-note { font-size: var(--fs-caption); line-height: 1.5; }
+body .uppercase { letter-spacing: .1em; font-weight: 600; }
+.font-mono, .stat-num { font-variant-numeric: tabular-nums; }
+
+/* Navigation & buttons */
+.nav-link, .mobile-nav-link { font-size: var(--fs-button); font-weight: 500; letter-spacing: 0; }
+.btn-3d-face, #home a.glass, #feedbackForm button[type="submit"], .adm-submit, #modalDoneBtn, #downloadVcardBtn {
+  font-size: var(--fs-button) !important; font-weight: 600 !important; line-height: 1.25; letter-spacing: .01em; }
+.filter-btn, #projectsGrid button, #projectsGrid a, .bye-btn, .bye-back, .adm-btn {
+  font-size: var(--fs-small) !important; font-weight: 600; line-height: 1.3; letter-spacing: .01em; }
+
+/* 16px inputs: iPhone-এ focus করলে zoom হবে না */
+@media (max-width: 768px) { body input, body textarea, body select { font-size: 1rem !important; } }
+</style>
